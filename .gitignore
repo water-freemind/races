@@ -1,3 +1,29 @@
-build
+# CMake/Ninja generated output
+/build/
+/cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Makefile
+build.ninja
+rules.ninja
+*.ninja
+
+# Embedded build artifacts
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+*.d
+*.o
+
+# STM32CubeMX local scratch files
 mx.scratch
-!.settings
+*.bak
+
+# Keep versioned project metadata and IDE settings
+!.settings/
